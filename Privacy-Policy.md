@@ -1,6 +1,6 @@
 PRIVACY POLICY
 
-This privacy policy governs your use of the mobile apps ("Application") for mobile devices that was created by Edmond Chan.
+This privacy policy governs your use of the mobile apps ("Application", "Otti Puzzle Saga") for mobile devices that was created by Edmond Chan.
 This privacy policy was last updated on July 6, 2020. 
 This privacy policy may change from time to time for any reason. If we make any material changes to our policies, we will place a prominent notice on our application listing on the playstore.
 If you have any questions or concerns about our privacy policies, feel free to contact us at any time.
